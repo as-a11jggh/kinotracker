@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://kinotracker.netlify.app/privacy.html">
+  <title>Данные и приватность — КиноТрекер</title>
+  <meta name="description" content="Как КиноТрекер хранит список сериалов и использует внешние сервисы каталога и перевода.">
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; background: #090b10; color: #f8fafc; }
+    body { margin: 0; line-height: 1.7; }
+    main { box-sizing: border-box; width: min(760px, 100%); margin: 0 auto; padding: 48px 24px 64px; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.04em; }
+    h2 { margin-top: 2rem; font-size: 1.2rem; }
+    p, li { color: #cbd5e1; }
+    a { color: #fbbf24; }
+    .back { display: inline-block; margin-bottom: 24px; color: #e2e8f0; }
+    .note { padding: 16px 18px; border: 1px solid #334155; border-radius: 16px; background: #111622; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← На главную</a>
+    <h1>Данные и приватность</h1>
+    <p class="note">КиноТрекер работает без регистрации. Список сериалов и отметки просмотра сохраняются в хранилище браузера на вашем устройстве; приложение не отправляет их на сервер и не синхронизирует между устройствами.</p>
+
+    <h2>Что сохраняется</h2>
+    <p>Ваш список, статусы сериалов, просмотренные серии и локальный кэш переводов хранятся в localStorage этого браузера. Очистка данных сайта в настройках браузера удалит этот список. При переносе на другое устройство список автоматически не переносится.</p>
+
+    <h2>Внешние сервисы</h2>
+    <p>Каталог, карточки сериалов и изображения загружаются из <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze</a>. Поисковый запрос может передаваться TVmaze; для перевода названий и запросов приложение обращается к <a href="https://mymemory.translated.net/" target="_blank" rel="noopener noreferrer">MyMemory</a>. Запросы выполняются браузером напрямую, поэтому соответствующие сервисы получают сетевые данные, обычные для HTTP-запроса, и переданный им поисковый текст. Доступность перевода зависит от внешнего сервиса и его лимитов; если перевод недоступен, приложение продолжает работу с исходным названием.</p>
+    <p>Для оформления страницы также загружаются Tailwind CSS с cdn.tailwindcss.com и шрифт Inter из Google Fonts. При открытии сайтов Telegram или ВКонтакте через кнопку отправки текст и ссылка передаются выбранной вами платформе.</p>
+
+    <h2>Источник каталога</h2>
+    <p>Данные о сериалах предоставляются <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze API</a> по лицензии CC BY-SA. Изображения постеров загружаются из сети TVmaze. Переводы предоставляются как подсказки внешнего сервиса и могут содержать ошибки.</p>
+
+    <h2>Аналитика и аккаунты</h2>
+    <p>В приложении нет регистрации, рекламных счетчиков и серверной базы пользовательских списков.</p>
+  </main>
+</body>
+</html>

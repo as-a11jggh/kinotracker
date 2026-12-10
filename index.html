@@ -4,6 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>КиноТрекер — Умный трекер сериалов с прогрессом по сериям</title>
+  <meta name="description" content="Ищите сериалы, отмечайте просмотренные серии и сохраняйте личный список в КиноТрекере." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#090b10" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="https://kinotracker.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="КиноТрекер" />
+  <meta property="og:title" content="КиноТрекер — прогресс по сериям" />
+  <meta property="og:description" content="Находите сериалы, собирайте список и отмечайте просмотренные эпизоды." />
+  <meta property="og:url" content="https://kinotracker.netlify.app/" />
+  <meta name="twitter:card" content="summary" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -437,6 +448,13 @@
       <div id="myListGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5"></div>
     </section>
   </main>
+
+  <footer class="border-t border-white/10 bg-[#090b10]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-400">
+      <p class="max-w-3xl leading-relaxed">Данные о сериалах предоставлены <a class="text-amber-300 hover:text-amber-200 underline underline-offset-2" href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze</a> (CC BY-SA). Поиск и перевод используют внешние сервисы; ваш список хранится в этом браузере.</p>
+      <a class="shrink-0 text-slate-300 hover:text-white underline underline-offset-2" href="/privacy.html">Данные и приватность</a>
+    </div>
+  </footer>
 
   <!-- МОДАЛЬНОЕ ОКНО СЕРИАЛА -->
   <div id="showModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85">
